@@ -45,6 +45,5 @@ Les services sont isolés dans des conteneurs Linux (LXC) sur le réseau local `
 
 ## Aperçu
 
-![Dashboard Homarr](docs/homarr.png)
-
-![Proxmox LXC](docs/proxmox.png)
+![Dashboard Homarr](homarr.png)
+![Proxmox LXC](proxmox.png)
